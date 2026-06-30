@@ -1,0 +1,19 @@
+# Qt Creator 配置文件
+*.user
+*.user.*
+
+# 编译生成的临时文件与目录
+build/
+build-*/
+*.o
+*.obj
+*.moc
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+Makefile
+*.Debug
+*.Release
+
+# 临时生成的二进制执行文件
+*.exe
